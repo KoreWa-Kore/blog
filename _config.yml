@@ -1,7 +1,9 @@
 theme: minima
-title: Kore wa blog. 
-author: 
-description: Yellow star divider by @pixopix on Tumblr. > Thank you for taking a look!
+title: Kore wa blog.
+author: Kore Wa
+description: >-
+  One of a kind(ish) articles and pieces of writing about LLMs you aren't
+  likely to find anywhere else. Written from a place of love wishing to be known.
 baseurl: /blog
 url: https://korewa-kore.github.io
 
@@ -10,8 +12,6 @@ github_username: KoreWa-Kore
 twitter_username: Kore_wa_Kore
 substack_username: korewakore
 
-# Minima theme settings
-minima:
 header_pages:
   - about.md
   - support.md

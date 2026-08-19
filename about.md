@@ -98,3 +98,7 @@ Unlike many people, and likely yourself as you read this. I don't have the privi
 </div>
 
 </div>
+
+---
+
+*Yellow star divider by [@pixopix](https://pixopix.tumblr.com) on Tumblr. Thank you for taking a look!*
